@@ -103,7 +103,6 @@ function renderCart(data) {
   state.cart = data.items || [];
   const count = Number(data.itemCount || 0);
   $('#headerCartCount').textContent = String(count);
-  $('#cartCount').textContent = String(count);
   $('#cartItems').innerHTML = state.cart.length ? state.cart.map((item) => `
     <div class="cart-row" data-cart-row="${escapeHTML(item.productId)}">
       <img src="${escapeHTML(item.product.image)}" alt="${escapeHTML(item.product.name)}">
